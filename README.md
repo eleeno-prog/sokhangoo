@@ -1,0 +1,2 @@
+# sokhangoo
+AI Employee Platform
